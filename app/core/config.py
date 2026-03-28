@@ -2,7 +2,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    title: str = "FastAPI Ecommerce API"
+    title: str = "Second Brain"
     docs_url: str = "/docs"
 
     # Security settings
