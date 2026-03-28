@@ -1,0 +1,6 @@
+- Install alembic `uv add alembic`
+- Initialize alembic to the alembic folder `alembic init alembic`
+- Configure alembic for async `(alembic/env.py)`
+- Configure script.py.mako to import `sqlmodel`
+- Generate migration `alembic revision --autogenerate -m "migration name"`
+- Upgrade db `alembic upgrade head`

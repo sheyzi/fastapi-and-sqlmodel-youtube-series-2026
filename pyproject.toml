@@ -1,0 +1,19 @@
+[project]
+name = "second-brain"
+version = "0.1.0"
+description = "Upload and chat with your documents."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "alembic>=1.18.4",
+    "fastapi-mail>=1.6.2",
+    "fastapi[standard]>=0.135.2",
+    "openai>=2.30.0",
+    "passlib>=1.7.4",
+    "pydantic-settings>=2.13.1",
+    "pypdf2>=3.0.1",
+    "python-jose[cryptography]>=3.5.0",
+    "python-multipart>=0.0.22",
+    "sqlmodel>=0.0.37",
+]
